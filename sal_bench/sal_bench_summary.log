@@ -1,0 +1,162 @@
+=== wsh SAL annotation benchmark (RISC-V) ===
+Date: Sat Dec  5 20:31:56 UTC 2026
+Architecture: riscv64
+Board: Sipeed Lichee RV Dock
+Kernel: 7.0.0-31-generic
+CPU: rv64imafdc_zicntr_zicsr_zifencei_zihpm_zaamo_zalrsc_zca_zcd
+libc: -rwxr-xr-x 1 root root 1534120 Nov  5 17:18 /lib/riscv64-linux-gnu/libc.so.6
+Iterations per function: 80
+Timeout per invocation: 30s
+
+
+=== Results ===
+Total benchmark time: 2753s (45m 53s)
+Total TAG entries:    2926
+Unique functions:     30
+_input_ptr (read):    496
+_output_ptr (write):  151
+_exec_ptr (exec):     0
+
+Per-function breakdown:
+---
+  SIGSEGV  READ  0x0
+  SIGSEGV  READ  0x1
+  SIGSEGV  READ  0x10
+  SIGSEGV  READ  0x100
+  SIGSEGV  READ  0x1000
+  SIGSEGV  READ  0x10000
+  SIGSEGV  READ  0x20
+  SIGSEGV  READ  0x200
+  SIGSEGV  READ  0x3e8
+  SIGSEGV  READ  0x40
+  SIGSEGV  READ  0x400
+  SIGSEGV  READ  0x41414140
+  SIGSEGV  READ  0x41414141
+  SIGSEGV  READ  0x424240
+  SIGSEGV  READ  0x424242
+  SIGSEGV  READ  0x42424240
+  SIGSEGV  READ  0x42424242
+  SIGSEGV  READ  0x5ffff00
+  SIGSEGV  READ  0x5ffff05
+  SIGSEGV  READ  0x60
+  SIGSEGV  READ  0x61001000
+  SIGSEGV  READ  0x64
+  SIGSEGV  READ  0x67001000
+  SIGSEGV  READ  0x68001000
+  SIGSEGV  READ  0x6e001000
+  SIGSEGV  READ  0x78
+  SIGSEGV  READ  0x7f
+  SIGSEGV  READ  0x7ff8
+  SIGSEGV  READ  0x7fff
+  SIGSEGV  READ  0x7ffffff8
+  SIGSEGV  READ  0x7fffffff
+  SIGSEGV  READ  0x80
+  SIGSEGV  READ  0x8000
+  SIGSEGV  READ  0xab424240
+  SIGSEGV  READ  0xf8
+  SIGSEGV  READ  0xff
+  SIGSEGV  READ  0xfff8
+  SIGSEGV  READ  0xffff
+  SIGSEGV  WRITE  0x0
+  SIGSEGV  WRITE  0x1
+  SIGSEGV  WRITE  0x10
+  SIGSEGV  WRITE  0x1000
+  SIGSEGV  WRITE  0x10000
+  SIGSEGV  WRITE  0x10021
+  SIGSEGV  WRITE  0x120
+  SIGSEGV  WRITE  0x20
+  SIGSEGV  WRITE  0x200
+  SIGSEGV  WRITE  0x2c
+  SIGSEGV  WRITE  0x2f22e8abbc
+  SIGSEGV  WRITE  0x37dd6a2099
+  SIGSEGV  WRITE  0x3e8
+  SIGSEGV  WRITE  0x40
+  SIGSEGV  WRITE  0x400
+  SIGSEGV  WRITE  0x41414141
+  SIGSEGV  WRITE  0x41414155
+  SIGSEGV  WRITE  0x424242
+  SIGSEGV  WRITE  0x42424242
+  SIGSEGV  WRITE  0x5ffff05
+  SIGSEGV  WRITE  0x61000c00
+  SIGSEGV  WRITE  0x61000c01
+  SIGSEGV  WRITE  0x61000c07
+  SIGSEGV  WRITE  0x61000c0c
+  SIGSEGV  WRITE  0x61000c20
+  SIGSEGV  WRITE  0x61000c21
+  SIGSEGV  WRITE  0x61000cff
+  SIGSEGV  WRITE  0x62000c00
+  SIGSEGV  WRITE  0x64
+  SIGSEGV  WRITE  0x67000000
+  SIGSEGV  WRITE  0x67000002
+  SIGSEGV  WRITE  0x68000000
+  SIGSEGV  WRITE  0x6d000c00
+  SIGSEGV  WRITE  0x6d000c0c
+  SIGSEGV  WRITE  0x6e000f9c
+  SIGSEGV  WRITE  0x6e000f9e
+  SIGSEGV  WRITE  0x7f
+  SIGSEGV  WRITE  0x7fff
+  SIGSEGV  WRITE  0x7fffffff
+  SIGSEGV  WRITE  0x80
+  SIGSEGV  WRITE  0x8000
+  SIGSEGV  WRITE  0xff
+  SIGSEGV  WRITE  0xffff
+  atof  argument1  _input_ptr
+  atoi  argument1  _input_ptr
+  atol  argument1  _input_ptr
+  bcmp  argument1  _input_ptr
+  bcmp  argument2  _input_ptr
+  index  argument1  _input_ptr
+  memchr  argument1  _input_ptr
+  memcpy  argument1  _output_ptr
+  memcpy  argument2  _input_ptr
+  memmove  argument1  _output_ptr
+  memmove  argument2  _input_ptr
+  memset  argument1  _output_ptr
+  rindex  argument1  _input_ptr
+  strcat  argument1  _input_ptr
+  strcat  argument1  _output_ptr
+  strcat  argument2  _input_ptr
+  strcmp  argument1  _input_ptr
+  strcmp  argument2  _input_ptr
+  strcoll  argument1  _input_ptr
+  strcoll  argument2  _input_ptr
+  strcpy  argument1  _output_ptr
+  strcpy  argument2  _input_ptr
+  strcspn  argument1  _input_ptr
+  strcspn  argument2  _input_ptr
+  strdup  argument1  _input_ptr
+  strlen  argument1  _input_ptr
+  strncat  argument1  _input_ptr
+  strncat  argument1  _output_ptr
+  strncat  argument2  _input_ptr
+  strncmp  argument1  _input_ptr
+  strncmp  argument2  _input_ptr
+  strncpy  argument1  _output_ptr
+  strncpy  argument2  _input_ptr
+  strnlen  argument1  _input_ptr
+  strpbrk  argument1  _input_ptr
+  strpbrk  argument2  _input_ptr
+  strspn  argument1  _input_ptr
+  strspn  argument2  _input_ptr
+  strstr  argument1  _input_ptr
+  strstr  argument2  _input_ptr
+  strtod  argument1  _input_ptr
+  strtod  argument2  _output_ptr
+  strtok  argument1  _input_ptr
+  strtok  argument2  _input_ptr
+  strtol  argument1  _input_ptr
+  strtol  argument2  _output_ptr
+  strtoul  argument1  _input_ptr
+  strtoul  argument2  _output_ptr
+  strxfrm  argument1  _output_ptr
+  strxfrm  argument2  _input_ptr
+
+PASS: Both read and write faults detected — signal handler is working!
+
+Output files:
+-rw-r--r-- 1 root root     382 Dec  5 20:31 /tmp/sal_bench/arch_metadata.json
+-rw-r--r-- 1 root root  130977 Dec  5 21:17 /tmp/sal_bench/learnwitch.log
+-rw-r--r-- 1 root root 1075788 Dec  5 21:17 /tmp/sal_bench/prototypes.log
+-rw-r--r-- 1 root root    4364 Dec  5 21:17 /tmp/sal_bench/sal_bench_summary.log
+
+=== benchmark complete ===

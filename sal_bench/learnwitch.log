@@ -1,0 +1,2926 @@
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x200
+SIG memcpy SIGSEGV READ 0x60
+SIG memcpy SIGSEGV READ 0x5ffff00 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV READ 0x20
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr -2
+SIG memcpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG memcpy SIGSEGV READ 0x78 CONTROLLED
+SIG memcpy SIGSEGV READ 0x7fff CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV WRITE 0xffff CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x5ffff05 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x20
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x424242 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr -2
+SIG memcpy SIGSEGV READ 0x42424240
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr -2
+SIG memcpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr -2
+SIG memcpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6e000f9c CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV READ 0x20
+TAG /lib/riscv64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x37dd6a2099
+TAG /lib/riscv64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x7f
+SIG memmove SIGSEGV READ 0xab424240
+SIG memmove SIGSEGV WRITE 0x2f22e8abbc
+SIG memmove SIGSEGV READ 0x200
+TAG /lib/riscv64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x1 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV WRITE 0xffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0xff
+SIG memset SIGSEGV WRITE 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x8000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x5ffff05 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0xff
+TAG /lib/riscv64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr -1
+SIG bcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr -1
+SIG bcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG bcmp SIGSEGV READ 0x80 CONTROLLED
+SIG bcmp SIGSEGV READ 0x20 CONTROLLED
+SIG bcmp SIGSEGV READ 0x200
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x10
+SIG bcmp SIGSEGV READ 0x3e8
+SIG bcmp SIGSEGV READ 0x1000 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG bcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG bcmp SIGSEGV READ 0x200
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr -1
+SIG bcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x80
+SIG bcmp SIGSEGV READ 0x100
+SIG bcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG bcmp SIGSEGV READ 0xfff8 CONTROLLED
+SIG bcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x1
+SIG bcmp SIGSEGV READ 0x3e8
+SIG bcmp SIGSEGV READ 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x3e8
+SIG bcmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x20
+SIG bcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG bcmp SIGSEGV READ 0x10 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG bcmp SIGSEGV READ 0x80
+SIG bcmp SIGSEGV READ 0x100
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr -1
+SIG bcmp SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr -1
+SIG bcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x424240 CONTROLLED
+SIG bcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr -1
+SIG bcmp SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x80
+SIG bcmp SIGSEGV READ 0xf8
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr -1
+SIG bcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG bcmp SIGSEGV READ 0x5ffff00 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x424240 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x78 CONTROLLED
+SIG bcmp SIGSEGV READ 0x40
+SIG bcmp SIGSEGV READ 0x100
+SIG bcmp SIGSEGV READ 0xfff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr -1
+SIG bcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG bcmp SIGSEGV READ 0x200
+SIG bcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x7ff8 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x64 CONTROLLED
+SIG bcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x40
+SIG bcmp SIGSEGV READ 0x424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr -1
+SIG bcmp SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument1 _input_ptr -1
+SIG bcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG bcmp SIGSEGV READ 0x100 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x3e8
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x3e8 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x60
+SIG memchr SIGSEGV READ 0x10000 CONTROLLED
+SIG memchr SIGSEGV READ 0xfff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0xf8 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x60 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x5ffff00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0xfff8 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x6e001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x60
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x20 CONTROLLED
+SIG memchr SIGSEGV READ 0x78
+TAG /lib/riscv64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x10
+SIG memchr SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x60
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x400 CONTROLLED
+SIG memchr SIGSEGV READ 0x1000 CONTROLLED
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0xf8
+TAG /lib/riscv64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+SIG memchr SIGSEGV READ 0x40 CONTROLLED
+SIG memchr SIGSEGV READ 0x10 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x7ff8 CONTROLLED
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr -2
+SIG strcpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcpy SIGSEGV READ 0x78 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x3e8 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10
+SIG strcpy SIGSEGV READ 0x1000
+SIG strcpy SIGSEGV READ 0x100
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr -2
+SIG strcpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV WRITE 0x7f
+SIG strcpy SIGSEGV READ 0x10
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr -2
+SIG strcpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV WRITE 0xff
+SIG strcpy SIGSEGV WRITE 0x0
+SIG strcpy SIGSEGV WRITE 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x3e8
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr -2
+SIG strcpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcpy SIGSEGV READ 0x40
+SIG strcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x200
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV READ 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr -2
+SIG strcpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcpy SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x64 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x100 CONTROLLED
+SIG strcpy SIGSEGV READ 0x8000 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x0
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV READ 0x80 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV WRITE 0x0
+SIG strcpy SIGSEGV READ 0x10
+SIG strcpy SIGSEGV READ 0x424240
+SIG strcpy SIGSEGV READ 0x78
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1
+SIG strcpy SIGSEGV WRITE 0x7f
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x5ffff05 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7f
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x3e8
+SIG strcpy SIGSEGV WRITE 0x20
+SIG strcpy SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x3e8
+SIG strcpy SIGSEGV READ 0x424240 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x80
+SIG strcpy SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr -2
+SIG strcpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr -2
+SIG strcpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x64
+SIG strcpy SIGSEGV READ 0xfff8 CONTROLLED
+SIG strcpy SIGSEGV READ 0x400 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6e000f9c CONTROLLED
+SIG strcpy SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strcpy SIGSEGV READ 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr -2
+SIG strcpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x200
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr -2
+SIG strcpy SIGSEGV READ 0x42424240
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV READ 0x68001000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 2
+SIG strncpy SIGSEGV WRITE 0x67000002 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncpy SIGSEGV READ 0x424240 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV READ 0x68001000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV WRITE 0x10021 CONTROLLED
+SIG strncpy SIGSEGV READ 0x1000
+SIG strncpy SIGSEGV WRITE 0x2c
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV WRITE 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV READ 0x68001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 20
+SIG strncpy SIGSEGV WRITE 0x41414155 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x120
+SIG strncpy SIGSEGV READ 0x100
+SIG strncpy SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x8000 CONTROLLED
+SIG strcat SIGSEGV READ 0x200
+SIG strcat SIGSEGV READ 0xf8
+SIG strcat SIGSEGV READ 0x40 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0xfff8 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x100
+SIG strcat SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 2
+SIG strcat SIGSEGV WRITE 0x6e000f9e CONTROLLED
+SIG strcat SIGSEGV READ 0x68001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x8000 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument2 _input_ptr -2
+SIG strcat SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x3e8
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x80
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x1
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x78 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x200
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x7f
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x3e8
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x8000 CONTROLLED
+SIG strcat SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x400
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x80
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x10
+SIG strcat SIGSEGV READ 0x200
+SIG strcat SIGSEGV READ 0x60
+SIG strcat SIGSEGV READ 0x1
+SIG strcat SIGSEGV READ 0x400
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x424240 CONTROLLED
+SIG strcat SIGSEGV READ 0x64
+SIG strcat SIGSEGV READ 0x80
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x3e8 CONTROLLED
+SIG strncat SIGSEGV READ 0x78 CONTROLLED
+SIG strncat SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0xfff8 CONTROLLED
+SIG strncat SIGSEGV READ 0x20
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 7
+SIG strncat SIGSEGV WRITE 0x61000c07 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument2 _input_ptr -2
+SIG strncat SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0xf8
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strncat SIGSEGV READ 0x5ffff00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 33
+SIG strncat SIGSEGV WRITE 0x61000c21 CONTROLLED
+SIG strncat SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument2 _input_ptr -2
+SIG strncat SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncat SIGSEGV READ 0x3e8 CONTROLLED
+SIG strncat SIGSEGV READ 0x400 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 12
+SIG strncat SIGSEGV WRITE 0x6d000c0c CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument2 _input_ptr -2
+SIG strncat SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x78
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x3e8
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 33
+SIG strncat SIGSEGV WRITE 0x61000c21 CONTROLLED
+SIG strncat SIGSEGV READ 0xf8
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument2 _input_ptr -2
+SIG strncat SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 1
+SIG strncat SIGSEGV WRITE 0x61000c01 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 255
+SIG strncat SIGSEGV WRITE 0x61000cff CONTROLLED
+SIG strncat SIGSEGV READ 0x78
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument2 _input_ptr -2
+SIG strncat SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncat SIGSEGV READ 0x5ffff00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x5ffff00 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x68001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x1000
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x3e8 CONTROLLED
+SIG strncat SIGSEGV READ 0x60 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strncat SIGSEGV READ 0x424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument2 _input_ptr -2
+SIG strncat SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+SIG strncat SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strncat SIGSEGV READ 0x5ffff00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0xf8
+SIG strncat SIGSEGV READ 0x200 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 12
+SIG strncat SIGSEGV WRITE 0x61000c0c CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x5ffff00 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x3e8
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0xf8
+SIG strncat SIGSEGV READ 0x424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 32
+SIG strncat SIGSEGV WRITE 0x61000c20 CONTROLLED
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+SIG strncat SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strncat SIGSEGV READ 0x8000 CONTROLLED
+SIG strncat SIGSEGV READ 0x10
+SIG strncat SIGSEGV READ 0xf8 CONTROLLED
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0xff
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1000
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV READ 0x400
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x8000 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x400
+SIG strcmp SIGSEGV READ 0x100 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x1000
+SIG strcmp SIGSEGV READ 0x3e8
+SIG strcmp SIGSEGV READ 0x200
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0xf8
+SIG strcmp SIGSEGV READ 0x20
+SIG strcmp SIGSEGV READ 0xffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x400 CONTROLLED
+SIG strcmp SIGSEGV READ 0xffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x80 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG strcmp SIGSEGV READ 0x3e8
+SIG strcmp SIGSEGV READ 0x78
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x3e8
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x20
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x200
+SIG strcmp SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x80
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0xffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x400
+SIG strcmp SIGSEGV READ 0x400
+SIG strcmp SIGSEGV READ 0x7f
+SIG strcmp SIGSEGV READ 0xf8
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x80
+SIG strcmp SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7f
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strcmp SIGSEGV READ 0x1
+SIG strcmp SIGSEGV READ 0x7f CONTROLLED
+SIG strcmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1000
+SIG strcmp SIGSEGV READ 0x80 CONTROLLED
+SIG strcmp SIGSEGV READ 0x80 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x3e8
+SIG strncmp SIGSEGV READ 0x1
+SIG strncmp SIGSEGV READ 0xff
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x1000
+SIG strncmp SIGSEGV READ 0xf8
+SIG strncmp SIGSEGV READ 0xf8
+SIG strncmp SIGSEGV READ 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x8000 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x20
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x20
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x1000 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV READ 0x40
+SIG strncmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strncmp SIGSEGV READ 0x40
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x80
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x200
+SIG strncmp SIGSEGV READ 0x10
+SIG strncmp SIGSEGV READ 0x40
+SIG strncmp SIGSEGV READ 0x7f CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0xfff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10000 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7f CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0xff
+SIG strncmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1000
+SIG strncmp SIGSEGV READ 0x40 CONTROLLED
+SIG strncmp SIGSEGV READ 0x8000 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x64
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x80
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV READ 0x200
+SIG strncmp SIGSEGV READ 0x8000 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1
+SIG strncmp SIGSEGV READ 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0xff CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0xff
+SIG strncmp SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strncmp SIGSEGV READ 0xfff8 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x7f CONTROLLED
+SIG strncmp SIGSEGV READ 0x64 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x64
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0xff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x80
+SIG strncmp SIGSEGV READ 0x7f
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+SIG strncmp SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7f
+TAG /lib/riscv64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x20
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x400
+SIG strcoll SIGSEGV READ 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x80
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7f
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x8000 CONTROLLED
+SIG strcoll SIGSEGV READ 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100
+SIG strcoll SIGSEGV READ 0x400
+SIG strcoll SIGSEGV READ 0x200
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strcoll SIGSEGV READ 0x1
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0xf8
+SIG strcoll SIGSEGV READ 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x1000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x200 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x400
+SIG strcoll SIGSEGV READ 0x100
+SIG strcoll SIGSEGV READ 0x100
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x3e8
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x80
+SIG strcoll SIGSEGV READ 0x3e8
+SIG strcoll SIGSEGV READ 0x64
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x5ffff00 CONTROLLED
+SIG strcoll SIGSEGV READ 0x80
+SIG strcoll SIGSEGV READ 0x8000 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x7fff CONTROLLED
+SIG strcoll SIGSEGV READ 0x200 CONTROLLED
+SIG strcoll SIGSEGV READ 0xffff CONTROLLED
+SIG strcoll SIGSEGV READ 0xff
+SIG strcoll SIGSEGV READ 0x20
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strlen SIGSEGV READ 0x8000 CONTROLLED
+SIG strlen SIGSEGV READ 0x200
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x80
+SIG strlen SIGSEGV READ 0x5ffff00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x424240 CONTROLLED
+SIG strlen SIGSEGV READ 0x80 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strlen SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x10
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x400
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x60
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x10000 CONTROLLED
+SIG strlen SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x200 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x400
+SIG strlen SIGSEGV READ 0x400
+SIG strlen SIGSEGV READ 0x100 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x10000 CONTROLLED
+SIG strlen SIGSEGV READ 0x78
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x100 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x3e8
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x40
+SIG strlen SIGSEGV READ 0x200
+SIG strlen SIGSEGV READ 0x1000 CONTROLLED
+SIG strlen SIGSEGV READ 0x424240 CONTROLLED
+SIG strlen SIGSEGV READ 0x400
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x40
+SIG strlen SIGSEGV READ 0x78
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x10
+SIG strlen SIGSEGV READ 0x1000
+SIG strlen SIGSEGV READ 0x100
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x78
+SIG strlen SIGSEGV READ 0x400
+SIG strlen SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x3e8
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x5ffff00 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x1000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x424240 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x1000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x80
+SIG strnlen SIGSEGV READ 0x80
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10
+SIG strnlen SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0xf8
+SIG strnlen SIGSEGV READ 0xfff8 CONTROLLED
+SIG strnlen SIGSEGV READ 0x40 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x200 CONTROLLED
+SIG strnlen SIGSEGV READ 0xf8 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strnlen SIGSEGV READ 0xfff8 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x3e8
+SIG strnlen SIGSEGV READ 0xfff8 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x200
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x80
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x40
+SIG strnlen SIGSEGV READ 0x80
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x5ffff00 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG index SIGSEGV READ 0xfff8 CONTROLLED
+SIG index SIGSEGV READ 0x60
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x3e8 CONTROLLED
+SIG index SIGSEGV READ 0x7ff8 CONTROLLED
+SIG index SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x80
+SIG index SIGSEGV READ 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x10 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+SIG index SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x40 CONTROLLED
+SIG index SIGSEGV READ 0x40
+SIG index SIGSEGV READ 0x100
+SIG index SIGSEGV READ 0x40 CONTROLLED
+SIG index SIGSEGV READ 0x3e8 CONTROLLED
+SIG index SIGSEGV READ 0x200
+SIG index SIGSEGV READ 0x5ffff00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x7ff8 CONTROLLED
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x8000 CONTROLLED
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x7ff8 CONTROLLED
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x7ff8 CONTROLLED
+SIG index SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG index SIGSEGV READ 0x100 CONTROLLED
+SIG index SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+SIG index SIGSEGV READ 0x40
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x80
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+SIG index SIGSEGV READ 0x424240 CONTROLLED
+SIG index SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 index argument1 _input_ptr -1
+SIG index SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0xf8 CONTROLLED
+SIG rindex SIGSEGV READ 0x7ff8 CONTROLLED
+SIG rindex SIGSEGV READ 0x10
+SIG rindex SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG rindex SIGSEGV READ 0x80
+SIG rindex SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x20
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x80
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x1000
+SIG rindex SIGSEGV READ 0x100 CONTROLLED
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x8000 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x200
+SIG rindex SIGSEGV READ 0x100
+SIG rindex SIGSEGV READ 0x10 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x5ffff00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x8000 CONTROLLED
+SIG rindex SIGSEGV READ 0x20 CONTROLLED
+SIG rindex SIGSEGV READ 0x100
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x400
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x80
+SIG rindex SIGSEGV READ 0xf8
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0xf8
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 rindex argument1 _input_ptr -1
+SIG rindex SIGSEGV READ 0x41414140 CONTROLLED
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x3e8
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x10
+SIG rindex SIGSEGV READ 0x67001000 CONTROLLED
+SIG rindex SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x20
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x10 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x20
+SIG strstr SIGSEGV READ 0x8000 CONTROLLED
+SIG strstr SIGSEGV READ 0x100
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0xf8
+SIG strstr SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x60
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x40 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0xff
+SIG strstr SIGSEGV READ 0x40
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x3e8
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x80
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x78
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x200
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strstr SIGSEGV READ 0x8000 CONTROLLED
+SIG strstr SIGSEGV READ 0x424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x1
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+SIG strstr SIGSEGV READ 0x3e8
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x60
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x80
+SIG strstr SIGSEGV READ 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0xfff8 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x20
+SIG strstr SIGSEGV READ 0x7f
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x40
+SIG strstr SIGSEGV READ 0xffff CONTROLLED
+SIG strstr SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x400
+SIG strstr SIGSEGV READ 0x3e8
+SIG strstr SIGSEGV READ 0x64 CONTROLLED
+SIG strstr SIGSEGV READ 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x7f
+SIG strpbrk SIGSEGV READ 0x1
+SIG strpbrk SIGSEGV READ 0x10 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x1
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x20
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x8000
+SIG strpbrk SIGSEGV READ 0x400
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x400
+SIG strpbrk SIGSEGV READ 0x8000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x8000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x3e8
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+SIG strpbrk SIGSEGV READ 0x80
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x7f
+SIG strpbrk SIGSEGV READ 0x200
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0xf8
+SIG strpbrk SIGSEGV READ 0x10
+SIG strpbrk SIGSEGV READ 0x20
+SIG strpbrk SIGSEGV READ 0x8000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x40 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10000
+SIG strpbrk SIGSEGV READ 0x400
+SIG strpbrk SIGSEGV READ 0xf8
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x200
+SIG strpbrk SIGSEGV READ 0x1 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x80 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0xffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0xffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x80 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x60
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strpbrk SIGSEGV READ 0xff
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr -1
+SIG strpbrk SIGSEGV READ 0x41414140 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr -1
+SIG strpbrk SIGSEGV READ 0x41414140 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x8000 CONTROLLED
+SIG strspn SIGSEGV READ 0x64 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x10
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x80
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+SIG strspn SIGSEGV READ 0x64 CONTROLLED
+SIG strspn SIGSEGV READ 0x1 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+SIG strspn SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x424242
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000
+SIG strspn SIGSEGV READ 0x10
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x8000 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x20
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x1000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x400 CONTROLLED
+SIG strspn SIGSEGV READ 0x7f
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x10
+SIG strspn SIGSEGV READ 0x20 CONTROLLED
+SIG strspn SIGSEGV READ 0x8000 CONTROLLED
+SIG strspn SIGSEGV READ 0x200
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x400
+SIG strspn SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+SIG strspn SIGSEGV READ 0x200
+SIG strspn SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0xff CONTROLLED
+SIG strspn SIGSEGV READ 0x3e8
+SIG strspn SIGSEGV READ 0x10
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7f
+SIG strspn SIGSEGV READ 0x40 CONTROLLED
+SIG strspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0xffff CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x20
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+SIG strcspn SIGSEGV READ 0x68001000
+SIG strcspn SIGSEGV READ 0x1000
+SIG strcspn SIGSEGV READ 0x400
+SIG strcspn SIGSEGV READ 0x8000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x8000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x80
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x3e8
+SIG strcspn SIGSEGV READ 0xff CONTROLLED
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7f
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x8000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+SIG strcspn SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x20
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x3e8
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x7f
+SIG strcspn SIGSEGV READ 0x400
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x400
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strcspn SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x8000 CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+SIG strtok SIGSEGV READ 0xff
+SIG strtok SIGSEGV READ 0x8000
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x1 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtok SIGSEGV READ 0x1
+SIG strtok SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtok SIGSEGV READ 0x400
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x3e8
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x20
+SIG strtok SIGSEGV READ 0x7f
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x3e8 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0xffff CONTROLLED
+SIG strtok SIGSEGV READ 0x1
+SIG strtok SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strtok SIGSEGV READ 0x400
+SIG strtok SIGSEGV READ 0x200
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0xff
+SIG strtok SIGSEGV READ 0x7f
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x1000
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+SIG strtok SIGSEGV READ 0x40
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x3e8 CONTROLLED
+SIG strtok SIGSEGV READ 0xffff CONTROLLED
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x400
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x200
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242
+SIG strtok SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strtok SIGSEGV READ 0x80
+SIG strtok SIGSEGV READ 0xffff CONTROLLED
+SIG strtok SIGSEGV READ 0x68001000
+SIG strtok SIGSEGV READ 0x10000 CONTROLLED
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+SIG strtok SIGSEGV READ 0x80
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x100 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x20
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x400 CONTROLLED
+SIG strdup SIGSEGV READ 0x8000 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x10000 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x200
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x200 CONTROLLED
+SIG strdup SIGSEGV READ 0xfff8 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x60 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x3e8
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x5ffff00 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x3e8
+SIG strdup SIGSEGV READ 0x78
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strdup SIGSEGV READ 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strdup SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x200
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x5ffff00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x20
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x80
+SIG strdup SIGSEGV READ 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x40
+SIG strdup SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strdup argument1 _input_ptr -1
+SIG strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x78
+SIG strxfrm SIGSEGV READ 0x424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x0
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x20 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x40
+SIG strxfrm SIGSEGV READ 0x400
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x3e8
+SIG strxfrm SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0xf8
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x424240 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x1000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x80
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x40
+SIG strxfrm SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x5ffff00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x68001000
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x78
+SIG strxfrm SIGSEGV READ 0x10000
+SIG strxfrm SIGSEGV WRITE 0x0
+SIG strxfrm SIGSEGV READ 0x10000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x100
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x20
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x200
+SIG strxfrm SIGSEGV WRITE 0x5ffff05 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x1000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x100
+SIG strxfrm SIGSEGV WRITE 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x3e8
+SIG strxfrm SIGSEGV WRITE 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x200
+SIG atoi SIGSEGV READ 0x1000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x400
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x1000
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x64
+SIG atoi SIGSEGV READ 0x1000
+SIG atoi SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG atoi SIGSEGV READ 0x100
+SIG atoi SIGSEGV READ 0x100
+SIG atoi SIGSEGV READ 0x10 CONTROLLED
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x200
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x64
+SIG atoi SIGSEGV READ 0x1000
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10000 CONTROLLED
+SIG atoi SIGSEGV READ 0xffff CONTROLLED
+SIG atoi SIGSEGV READ 0x8000 CONTROLLED
+SIG atoi SIGSEGV READ 0x1
+SIG atoi SIGSEGV READ 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x1
+SIG atoi SIGSEGV READ 0x3e8
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x40
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x3e8
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x8000 CONTROLLED
+SIG atoi SIGSEGV READ 0x1000 CONTROLLED
+SIG atoi SIGSEGV READ 0x40
+SIG atoi SIGSEGV READ 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0xff CONTROLLED
+SIG atoi SIGSEGV READ 0x10 CONTROLLED
+SIG atoi SIGSEGV READ 0x40 CONTROLLED
+SIG atoi SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+SIG atoi SIGSEGV READ 0xff
+SIG atoi SIGSEGV READ 0x80
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x1000
+SIG atoi SIGSEGV READ 0x1
+SIG atoi SIGSEGV READ 0xff
+SIG atoi SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x80
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+SIG atol SIGSEGV READ 0xff
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x1
+SIG atol SIGSEGV READ 0x20
+SIG atol SIGSEGV READ 0x20
+SIG atol SIGSEGV READ 0x424242 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x10000 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0xff
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+SIG atol SIGSEGV READ 0x1
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+SIG atol SIGSEGV READ 0x10
+SIG atol SIGSEGV READ 0x7f
+SIG atol SIGSEGV READ 0x424242 CONTROLLED
+SIG atol SIGSEGV READ 0x10 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atol SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x1
+SIG atol SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atol SIGSEGV READ 0xff
+SIG atol SIGSEGV READ 0x7f
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG atol SIGSEGV READ 0x1
+SIG atol SIGSEGV READ 0x20
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0xff
+SIG atol SIGSEGV READ 0x424242 CONTROLLED
+SIG atol SIGSEGV READ 0x10000 CONTROLLED
+SIG atol SIGSEGV READ 0x3e8
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x10 CONTROLLED
+SIG atol SIGSEGV READ 0x100
+SIG atol SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x20 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG atol SIGSEGV READ 0x200
+SIG atol SIGSEGV READ 0xff
+SIG atol SIGSEGV READ 0x1
+SIG atol SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x64
+SIG atof SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0xff CONTROLLED
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x100
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x100
+SIG atof SIGSEGV READ 0x80 CONTROLLED
+SIG atof SIGSEGV READ 0x8000 CONTROLLED
+SIG atof SIGSEGV READ 0x80
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x40
+SIG atof SIGSEGV READ 0xffff CONTROLLED
+SIG atof SIGSEGV READ 0x200
+SIG atof SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x80 CONTROLLED
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x200
+SIG atof SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x200
+SIG atof SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10
+SIG atof SIGSEGV READ 0x64 CONTROLLED
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x80
+SIG atof SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x1 CONTROLLED
+SIG atof SIGSEGV READ 0x200
+SIG atof SIGSEGV READ 0x1000
+SIG atof SIGSEGV READ 0x20
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x400
+SIG atof SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x40
+SIG atof SIGSEGV READ 0x64 CONTROLLED
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x3e8
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10
+SIG atof SIGSEGV READ 0x3e8
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x100
+SIG atof SIGSEGV READ 0x3e8
+SIG atof SIGSEGV READ 0x1
+SIG atof SIGSEGV READ 0xff CONTROLLED
+SIG atof SIGSEGV READ 0xffff CONTROLLED
+SIG atof SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0xff
+SIG atof SIGSEGV READ 0x100
+SIG atof SIGSEGV READ 0x80
+SIG atof SIGSEGV READ 0x200 CONTROLLED
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0xffff CONTROLLED
+SIG atof SIGSEGV READ 0x10
+TAG /lib/riscv64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atof SIGSEGV READ 0xffff CONTROLLED
+SIG atof SIGSEGV READ 0x0
+SIG strtol SIGSEGV READ 0x0
+SIG strtol SIGSEGV READ 0x200
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtol SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtol argument1 _input_ptr 0
+SIG strtol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtol argument1 _input_ptr 0
+SIG strtol SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtol SIGSEGV READ 0x7f
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtol argument1 _input_ptr 0
+SIG strtol SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtol SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtol argument1 _input_ptr 0
+SIG strtol SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x7fffffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtol SIGSEGV READ 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtol argument1 _input_ptr 0
+SIG strtol SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtol SIGSEGV READ 0x1000
+SIG strtol SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strtol SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtol argument1 _input_ptr 0
+SIG strtol SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtol SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtol SIGSEGV READ 0x0
+SIG strtol SIGSEGV READ 0x0
+SIG strtol SIGSEGV READ 0x64
+SIG strtol SIGSEGV READ 0x424242 CONTROLLED
+SIG strtoul SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtoul SIGSEGV READ 0x80
+SIG strtoul SIGSEGV WRITE 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtoul SIGSEGV READ 0x0
+SIG strtoul SIGSEGV WRITE 0x1
+SIG strtoul SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtoul SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtoul argument1 _input_ptr 0
+SIG strtoul SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0xff
+SIG strtoul SIGSEGV READ 0x0
+SIG strtoul SIGSEGV READ 0x1
+SIG strtoul SIGSEGV WRITE 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtoul argument1 _input_ptr 0
+SIG strtoul SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x10000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0xff
+SIG strtoul SIGSEGV WRITE 0x1
+SIG strtoul SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strtoul SIGSEGV READ 0xff
+SIG strtoul SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x8000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x400
+SIG strtod SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x40 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x64
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6e000f9c CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x400
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0xff
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x40
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x200 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x1000
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x8000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x7f
+SIG strtod SIGSEGV READ 0x7f
+SIG strtod SIGSEGV WRITE 0x424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x10
+SIG strtod SIGSEGV READ 0x1
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x20
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+TAG /lib/riscv64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED

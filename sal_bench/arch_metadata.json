@@ -1,0 +1,10 @@
+{
+  "architecture": "riscv64",
+  "board": "Sipeed Lichee RV Dock",
+  "kernel": "7.0.0-31-generic",
+  "cpu_isa": "rv64imafdc_zicntr_zicsr_zifencei_zihpm_zaamo_zalrsc_zca_zcd",
+  "libc_path": "/lib/riscv64-linux-gnu/libc.so.6",
+  "libc_version": "GNU C Library (Ubuntu GLIBC 2.39-0ubuntu8.12) stable release version 2.39.",
+  "iterations": 80,
+  "timestamp": "2026-12-05T20:31:57Z"
+}
