@@ -1,4 +1,4 @@
-# WCC/wsh SAL Benchmark — RISC-V Cross-Architecture Results
+# WCC/wsh SAL Benchmark — RISC-V Native Results
 
 ## Overview
 
@@ -92,7 +92,7 @@ reduced denominator.
 ```bibtex
 @dataset{brossard_2026_wcc_sal_riscv,
   author    = {Brossard, Jonathan},
-  title     = {{WCC/wsh SAL Benchmark: Cross-Architecture Fault-Injection
+  title     = {{WCC/wsh SAL Benchmark: Native Fault-Injection
                Oracle Results on RISC-V}},
   year      = {2026},
   publisher = {Zenodo},
