@@ -50,7 +50,7 @@ The RISC-V port required five portability fixes to WCC (commit 93cb0da):
 | Functions tested         | 31       | 30*      |
 | Parameters evaluated     | 73       | 72*      |
 | Correct classifications  | 72       | 71       |
-| Accuracy                 | 98.44%   | 98.61%** |
+| Accuracy                 | 98%   | 98%** |
 | Total TAG entries        | 2920     | 2926     |
 | Benchmark time           | ~12 min  | ~46 min  |
 | Iterations per function  | 80       | 80       |
