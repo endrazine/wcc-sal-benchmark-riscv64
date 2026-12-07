@@ -96,6 +96,7 @@ reduced denominator.
                Oracle Results on RISC-V}},
   year      = {2026},
   publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24922402},
   note      = {Sipeed LicheeRV Dock, Allwinner D1, XuanTie C906 RV64GC}
 }
 ```
