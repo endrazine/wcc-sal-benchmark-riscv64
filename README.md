@@ -7,7 +7,7 @@ This archive contains the results of running the Witchcraft Compiler Collection 
 cross-architecture portability of the fault-injection oracle for inferring function parameter
 access modes (`_In_`, `_Out_`, `_Inout_`).
 
-The benchmark was originally developed and validated on x86_64, achieving 98.44% accuracy
+The benchmark was originally developed and validated on x86_64, achieving 98% accuracy
 against Microsoft's SAL ground truth (31 functions, 73 parameters from the Windows SDK).
 This archive demonstrates identical accuracy on RISC-V, confirming that the fault-injection
 methodology generalises across instruction set architectures.
